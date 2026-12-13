@@ -5,7 +5,7 @@ A machine learning project that classifies Saudi date varieties from images, bui
 > Final project for the Machine Learning for Data Science course, Data Science Department, Umm Al-Qura University.
 
 
-https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/drive/1XC4GZnkqz-h_hdelqNzRI1tDU1tRMdmL)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1XC4GZnkqz-h_hdelqNzRI1tDU1tRMdmL)
 
 
 ## Dataset
