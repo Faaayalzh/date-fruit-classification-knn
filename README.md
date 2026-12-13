@@ -4,6 +4,10 @@ A machine learning project that classifies Saudi date varieties from images, bui
 
 > Final project for the Machine Learning for Data Science course, Data Science Department, Umm Al-Qura University.
 
+
+https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/drive/1XC4GZnkqz-h_hdelqNzRI1tDU1tRMdmL)
+
+
 ## Dataset
 - Source: [SODA Challenge on Kaggle](https://www.kaggle.com/competitions/soda-challenge/overview). The data is not included in this repo.
 - 1,829 training images, 13 balanced classes (about 140 images each), and 784 test images.
